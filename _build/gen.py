@@ -29,7 +29,7 @@ PUBS = [
        kw=["Long-Context LLM","Context Compression","Scaling Laws","Benchmark"], kw_hl=[],
        sm="Across 27 compressor setups (0.6B–90B), larger compressors give more fluent but less faithful memory: QA accuracy on knowledge overwriting and semantic drift drops by up to 34.2%, and 3–4B compressors are often the most faithful. Releases CoFiBench (22,894 QA pairs).",
        ln=[("Paper","https://rshnnn.github.io/When-Less-Is-More/"),("Code","https://github.com/Rshnnn/When-Less-Is-More"),("Dataset","https://huggingface.co/datasets/Rshnn/CoFiBench")]),
-  dict(id="ccor", first=False, venue="ICLR 2027 submission", fig="ccor.png", figalt="CCoR framework",
+  dict(id="ccor", first=False, venue="ICLR 2027", fig="ccor.png", figalt="CCoR framework",
        title="CCoR: Reasoning-Aware Context Compression via Submodular Information Gain", url="https://openreview.net/forum?id=1yd42Deiyw",
        hl=[], au="Chengzhengxu Li, Guoxin Ma, ME, Xingyilang Yin, Xian Guo, Ming Xia",
        kw=["Reasoning-Aware Compression","RAG / Long Context","RL Post-Training (GRPO)","Latent Memory"],
